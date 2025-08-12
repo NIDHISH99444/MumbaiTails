@@ -159,3 +159,68 @@ footer a{ color:#dfe7ea; opacity:.9; }
 @media (prefers-reduced-motion: reduce){
   *{ transition:none !important; animation:none !important; }
 }
+
+/* Highlight helper for key words */
+.highlight {
+  background: none;
+  color: #264653;
+  font-weight: 700;
+  padding: 0 .08em;
+}
+
+/* ---------- CONTACT FORM FIXES & RESPONSIVE ---------- */
+
+/* Structured labels & spacing */
+#contact label { display:block; font-weight:600; margin:0 0 .6rem; }
+#contact input, #contact textarea, #contact select { margin-top:.35rem; }
+
+/* Undo full-width for checkboxes/radios & align neatly */
+#contact input[type="checkbox"],
+#contact input[type="radio"]{
+  width:auto; height:1.1rem; min-width:1.1rem;
+  margin:0; vertical-align:middle;
+  accent-color: var(--gold);
+}
+
+/* Temperament options: aligned grid so the box sits flush with text */
+#contact fieldset{ border:0; padding:0; margin:0 0 1rem; }
+#contact fieldset legend{ font-weight:700; margin-bottom:.5rem; }
+#contact fieldset label{
+  display:grid;
+  grid-template-columns: 1.25em auto;  /* box | text */
+  align-items:center;
+  gap:.6rem;
+  margin:.45rem 0;
+  cursor:pointer;
+}
+#contact fieldset label input{ justify-self:start; align-self:center; }
+
+/* Better focus ring on dark background */
+#contact input:focus,
+#contact textarea:focus,
+#contact select:focus{
+  border-color: rgba(255,255,255,.85);
+  box-shadow: 0 0 0 3px rgba(255,255,255,.22);
+  outline: none;
+}
+
+/* Contact grid tweaks for small screens */
+@media (max-width: 900px){
+  .contact .grid{ grid-template-columns:1fr; }
+}
+@media (max-width: 520px){
+  /* prevent mobile zoom on focus */
+  #contact input, #contact textarea, #contact select{ font-size:16px; }
+  /* full-width primary button for easier tapping */
+  #contact .btn-primary{ width:100%; }
+}
+
+/* Lists inside cards: tidy spacing */
+.card ul{ padding-left:1.1rem; margin:.6rem 0 0; }
+.card li{ margin:.35rem 0; }
+
+/* Small-screen button/cta polish */
+@media (max-width: 420px){
+  .cta-row{ gap:.6rem; }
+  .btn{ width:100%; }
+}

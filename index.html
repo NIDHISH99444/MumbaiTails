@@ -71,20 +71,24 @@
   </header>
 
   <!-- ABOUT -->
-  <section id="about" class="about section" aria-labelledby="about-title">
-    <div class="container content">
-      <div class="card">
-        <h2 id="about-title">About MumbaiTails</h2>
-        <p>We’re your pet’s best friend in the city. Our team provides loving, reliable care so your pet feels at home—whether it’s a quick day visit or a cozy overnight.</p>
-        <ul>
-          <li>24×7 supervision and CCTV</li>
-          <li>Clean, climate-controlled rooms</li>
-          <li>Playtime, walks, and enrichment</li>
-        </ul>
-      </div>
-      <img class="card" src="assets/images/cureDog.jpg" alt="Happy dog playing at MumbaiTails" />
+ <section id="about" class="about section" aria-labelledby="about-title">
+  <div class="container content">
+    <div class="card">
+      <h2 id="about-title">About MumbaiTails</h2>
+      <p>We’re your pet’s best friend in the city. Our team provides loving, reliable care so your pet feels at home—whether it’s a quick day visit or a cozy overnight.</p>
+     <ul>
+        <li><span class="highlight">First-Night Comfort Guarantee</span> — refund <span class="highlight">unused nights</span> if your pet struggles</li>
+        <li><span class="highlight">Complimentary bath</span> before handover for stays <span class="highlight">over 5 nights</span></li>
+        <li><span class="highlight">Daily WhatsApp “pupdates”</span> — photos/videos <span class="highlight">4× per day</span></li>
+        <li><span class="highlight">Behaviour & temperament assessment</span> before <span class="highlight">group play</span> or shared spaces</li>
+        <li><span class="highlight">Structured enrichment</span>: <span class="highlight">sniff walks</span>, <span class="highlight">puzzle toys</span>, basic cue refresh</li>
+        <li><span class="highlight">Anxiety-friendly stays</span>: <span class="highlight">slow introductions</span> & <span class="highlight">pheromone diffusers</span></li>
+        <li><span class="highlight">Clean</span>, <span class="highlight">climate-controlled rooms</span></li>
+    </ul>
     </div>
-  </section>
+    <img class="card" src="assets/images/boys.png" alt="Happy dog playing at MumbaiTails" />
+  </div>
+</section>
 
   <!-- SERVICES -->
   <section id="services" class="services section" aria-labelledby="services-title">
@@ -117,17 +121,17 @@
       <p style="margin:0 0 20px; opacity:.85">Meet the heart, brains, and wagging tail behind MumbaiTails!</p>
       <div class="grid-3">
         <article class="team-card">
-          <img class="avatar" src="assets/images/team2.jpg" alt="Photo of your wife">
+          <img class="avatar" src="assets/images/kirti.png" alt="Photo of your wife">
           <div class="team-name">Kirti Gupta</div>
           <div class="team-role">Director of Belly Rubs & Snuggles</div>
         </article>
         <article class="team-card">
-          <img class="avatar" src="assets/images/team3.jpg" alt="Photo of your pet">
+          <img class="avatar" src="assets/images/rio.png" alt="Photo of your pet">
           <div class="team-name">Rio</div>
           <div class="team-role">Chief Barketing Officer (CBO)</div>
         </article>
         <article class="team-card">
-          <img class="avatar" src="assets/images/team1.jpg" alt="Photo of Nidhish Singhal">
+          <img class="avatar" src="assets/images/nidhish.png" alt="Photo of Nidhish Singhal">
           <div class="team-name">Nidhish Singhal</div>
           <div class="team-role">Chief Treat Officer (CTO)</div>
         </article>
@@ -141,22 +145,39 @@
       <h2 id="contact-title">Contact Us</h2>
       <div class="grid">
         <div>
-          <p><strong>Phone:</strong> <a href="tel:+919999999999">+91 99xx-xxx-xxx</a></p>
-          <p><strong>WhatsApp:</strong> <a href="https://wa.me/919999999999" target="_blank" rel="noopener">Message us</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+919999999999">+91 9944429911</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/919944429911" target="_blank" rel="noopener">Message us</a></p>
           <p><strong>Address:</strong> Bandra, Mumbai</p>
           <p>Open daily • 8am–8pm</p>
         </div>
         <form onsubmit="handleSubmit(event)" class="card" style="background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.2);">
-          <label> Name
-            <input type="text" name="name" placeholder="Your name" required>
-          </label><br><br>
-          <label> Phone / WhatsApp
-            <input type="tel" name="phone" placeholder="+91 ..." required>
-          </label><br><br>
-          <label> Message
-            <textarea name="message" rows="4" placeholder="Tell us about your pet"></textarea>
-          </label><br><br>
-          <button class="btn btn-primary" type="submit">Send</button>
+            <label for="name"> Name
+                <input id="name" type="text" name="name" placeholder="Your name" required>
+            </label>
+
+            <label for="whatsapp"> WhatsApp
+                <input id="whatsapp" type="tel" name="whatsapp" inputmode="tel"
+                    pattern="^(?:\\+91)?[6-9]\\d{9}$"
+                    placeholder="+91 9876543210" required>
+            </label>
+
+        
+            <label for="breed"> Breed
+                <input id="breed" type="text" name="breed" placeholder="Labrador, Indie, Persian..." required>
+            </label>
+
+            <fieldset style="border:none; padding:0; margin:0 0 16px;">
+                <legend style="font-weight:600;">Temperament (select one or more)</legend>
+                <label><input type="checkbox" name="temperament" value="Friendly with people"> Friendly with people</label>
+                <label><input type="checkbox" name="temperament" value="Friendly with dogs"> Friendly with dogs</label>
+                <label><input type="checkbox" name="temperament" value="Shy/Anxious"> Shy / Anxious</label>
+                <label><input type="checkbox" name="temperament" value="High energy"> High energy</label>
+                <label><input type="checkbox" name="temperament" value="Reactive — needs solo play"> Reactive — needs solo play</label>
+            </fieldset>
+
+
+
+            <button class="btn btn-primary" type="submit">Send</button>
         </form>
       </div>
     </div>
